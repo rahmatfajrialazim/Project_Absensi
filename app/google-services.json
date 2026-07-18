@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "594365317948",
+    "project_id": "project-absensi-916fb",
+    "storage_bucket": "project-absensi-916fb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:594365317948:android:b108a0731950695a04d439",
+        "android_client_info": {
+          "package_name": "com.dicoding.projectabsen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApPc_O8JrwPWJBBD_GfVyPN2GyJzltTMY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
